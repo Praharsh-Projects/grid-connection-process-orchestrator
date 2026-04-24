@@ -1,0 +1,16 @@
+{
+  "instance": {
+    "id": "example-instance-id",
+    "definitionKey": "grid-connection-request",
+    "businessKey": "REQ-1001",
+    "status": "RUNNING",
+    "currentNodeId": "technical-review"
+  },
+  "tasks": [
+    {
+      "name": "Technical review",
+      "status": "OPEN"
+    }
+  ]
+}
+
